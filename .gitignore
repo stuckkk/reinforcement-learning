@@ -2,3 +2,5 @@ __pycache__
 7_gym-PPO/results
 7_gym-PPO/gifs
 8_gym-DDPG/results
+8_gym-DDPG/MUJOCO_LOG.TXT
+9_gym-exploration/results

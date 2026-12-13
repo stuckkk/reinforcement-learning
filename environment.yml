@@ -9,6 +9,7 @@ dependencies:
   - swig
   - pygame
   - gymnasium
+  - gymnasium-mujoco
   - tensorboardx
   - notebook
   - jupyterlab
